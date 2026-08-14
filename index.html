@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afiche — Bodegón &amp; Cocina Casera · Zárate</title>
+  <meta name="description" content="Afiche, bodegón de comida casera en Zárate. Pastas hechas en casa, parrilla, menú ejecutivo, delivery y take away. Independencia 963, Zárate. Llamanos al 03487-448944." />
+  <meta property="og:title" content="Afiche — Bodegón &amp; Cocina Casera · Zárate" />
+  <meta property="og:description" content="Comida casera y porciones generosas en el corazón de Zárate. ★ 4,6 — Independencia 963. Reservas y delivery al 03487-448944." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23B3431F'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23F6F1E7' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="#inicio" aria-label="Afiche, volver al inicio">
+        <span class="nav__brand-name">Afiche</span>
+        <span class="nav__brand-sub">bodegón · zárate</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Carta</a>
+        <a href="#galeria">Galería</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav__cta" href="tel:+543487448944">📞 03487-448944</a>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Bodegón &amp; cocina casera — Zárate, Buenos Aires</p>
+          <h1 class="hero__title reveal">
+            Afiche<span class="hero__title-dot">.</span>
+          </h1>
+          <p class="hero__tagline reveal">
+            Pastas como en casa, pero en <em>nuestra</em> casa. Comida casera,
+            porciones generosas y un ambiente que invita a quedarse.
+          </p>
+
+          <div class="hero__rating reveal">
+            <span class="stars" aria-hidden="true">
+              <span class="stars__fill" style="width: 92%"></span>
+            </span>
+            <span class="hero__rating-text"><strong>4,6</strong> en Google · +1.200 opiniones</span>
+          </div>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="tel:+543487448944">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Reservar por teléfono
+            </a>
+            <a class="btn btn--ghost" href="#menu">Ver la carta ↓</a>
+          </div>
+
+          <p class="hero__address reveal">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Independencia 963, B2800 Zárate — Pcia. de Buenos Aires
+          </p>
+        </div>
+
+        <div class="hero__media reveal">
+          <figure class="hero__figure">
+            <img
+              src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1100&q=80"
+              alt="Ambiente cálido del restaurante Afiche en Zárate"
+              loading="eager" />
+            <figcaption class="hero__figure-cap">“Un poco de los mediodías en casa” — @afichezarate</figcaption>
+          </figure>
+          <div class="hero__badge" aria-hidden="true">
+            <span class="hero__badge-stars">★★★★★</span>
+            <strong>4,6</strong>
+            <small>en Google</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Pastas caseras</span><i>★</i>
+          <span>Menú ejecutivo</span><i>★</i>
+          <span>Delivery &amp; take away</span><i>★</i>
+          <span>Reservas por teléfono</span><i>★</i>
+          <span>Ambiente familiar</span><i>★</i>
+          <span>Pastas caseras</span><i>★</i>
+          <span>Menú ejecutivo</span><i>★</i>
+          <span>Delivery &amp; take away</span><i>★</i>
+          <span>Reservas por teléfono</span><i>★</i>
+          <span>Ambiente familiar</span><i>★</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <p class="eyebrow reveal">01 — Nosotros</p>
+        <h2 class="section__title reveal">Un clásico de Zárate,<br /><em>de barrio y de casa</em></h2>
+
+        <div class="nosotros">
+          <figure class="nosotros__media reveal">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+              alt="Interior del salón del restaurante Afiche" loading="lazy" />
+            <span class="nosotros__stamp" aria-hidden="true">desde<br /><strong>Zárate</strong></span>
+          </figure>
+
+          <div class="nosotros__body">
+            <p class="reveal">
+              En <strong>Afiche</strong> cocinamos como en las casas de antes: con recetas
+              de tradición, materia prima fresca y porciones que no te dejan con hambre.
+              Somos un punto de encuentro para el almuerzo del trabajo, la comida
+              familiar y la cena tranquila.
+            </p>
+            <p class="reveal">
+              Nuestra carta es amplia y casera: <strong>pastas hechas en el día</strong>,
+              clásicos de parrilla, guisos y platos de la abuela, con opciones para
+              llevar o pedir a domicilio.
+            </p>
+
+            <ul class="nosotros__features">
+              <li class="reveal">
+                <span class="nosotros__icon" aria-hidden="true">🍝</span>
+                <div>
+                  <h3>Pastas como en casa</h3>
+                  <p>Hechas en el día, con salsas de la casa.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="nosotros__icon" aria-hidden="true">🥩</span>
+                <div>
+                  <h3>Porciones generosas</h3>
+                  <p>Estilo bodegón: abundante y sabroso.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="nosotros__icon" aria-hidden="true">🏠</span>
+                <div>
+                  <h3>Ambiente familiar</h3>
+                  <p>Cálido y sin vueltas, para todos los días.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="nosotros__icon" aria-hidden="true">🛵</span>
+                <div>
+                  <h3>Delivery &amp; take away</h3>
+                  <p>Pedí por teléfono y retirá o recibí en casa.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat reveal">
+            <span class="stat__value">4,6<span class="stat__suffix">★</span></span>
+            <span class="stat__label">Calificación en Google</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__value">+1.200</span>
+            <span class="stat__label">Opiniones de clientes</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__value">6<span class="stat__suffix">días</span></span>
+            <span class="stat__label">Atención de lunes a sábado</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__value">100<span class="stat__suffix">%</span></span>
+            <span class="stat__label">Cocina casera</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section class="section section--alt" id="menu">
+      <div class="container">
+        <p class="eyebrow reveal">02 — Carta</p>
+        <h2 class="section__title reveal">Lo que se cocina<br /><em>en Afiche</em></h2>
+        <p class="section__lead reveal">
+          Carta orientativa — los platos del día y precios se consultan en el local o
+          llamando al <a href="tel:+543487448944">03487-448944</a>.
+        </p>
+
+        <div class="tabs reveal" role="tablist" aria-label="Categorías de la carta">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="entradas">Entradas</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pastas">Pastas</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="principales">Principales</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="postres">Postres</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="bebidas">Bebidas</button>
+        </div>
+
+        <div class="menu-panel is-active" id="panel-entradas" role="tabpanel">
+          <ul class="menu-list">
+            <li class="menu-item reveal"><span class="menu-item__name">Panera de la casa</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con queso crema y verdeo — para abrir el apetito</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Empanadas caseras</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Al horno, con masa de la casa</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Tabla de fiambres y quesos</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Para compartir entre dos o más</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Matambre a la pizza</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Clásico de bodegón, con abundante muzza</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="panel-pastas" role="tabpanel" hidden>
+          <ul class="menu-list">
+            <li class="menu-item reveal"><span class="menu-item__name">Sorrentinos de ricota y nuez</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con salsa de la casa</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Ravioles caseros</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">De verdura, con bolognesa o fileto</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Ñoquis de papa</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Hechos en casa, con manteca y salvia o salsa a elección</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Tallarines caseros</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con bolognesa, fileto o crema</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Canelones de verdura</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Gratinados con salsa blanca</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="panel-principales" role="tabpanel" hidden>
+          <ul class="menu-list">
+            <li class="menu-item reveal"><span class="menu-item__name">Bife de chorizo</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">A la parrilla, con guarnición a elección</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Paella de la casa</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Arroz, mariscos y pollo — especialidad de Afiche</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Risotto de lomo y hongos</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Cremoso, con queso y lomo salteado</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Pechito de cerdo laqueado</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con batatas caramelizadas</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Merluza a la romana</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con papas fritas o puré</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Milanesa napolitana</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con papas fritas — como corresponde</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Pollo a la cacerola</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Estofado casero con vegetales</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="panel-postres" role="tabpanel" hidden>
+          <ul class="menu-list">
+            <li class="menu-item reveal"><span class="menu-item__name">Don Pedro</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Helado de crema americana con whisky y nuez</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Flan casero</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con dulce de leche o crema</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Queso y dulce</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con dulce de batata o membrillo</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Helados</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Varios gustos, con copa o cucurucho</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="panel-bebidas" role="tabpanel" hidden>
+          <ul class="menu-list">
+            <li class="menu-item reveal"><span class="menu-item__name">Vinos</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Selección de bodegas argentinas, por copa o botella</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Cervezas</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Tirada y en botella</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Gaseosas y aguas</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Con y sin gas</span></li>
+            <li class="menu-item reveal"><span class="menu-item__name">Café y digestivos</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__desc">Para el final de la comida</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-executivo reveal">
+          <span class="menu-executivo__tag">Mediodía</span>
+          <p><strong>Menú ejecutivo</strong> de lunes a viernes de 12 a 15 hs — plato principal, guarnición y bebida. El almuerzo más rico y al mejor precio lo encontrás en Afiche.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <p class="eyebrow reveal">03 — Galería</p>
+        <h2 class="section__title reveal">Sabores que<br /><em>se ven y se prueban</em></h2>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery__item gallery__item--tall reveal">
+          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80" alt="Plato de pastas caseras" loading="lazy" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=80" alt="Bife de chorizo a la parrilla" loading="lazy" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" alt="Brochetas a la parrilla" loading="lazy" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80" alt="Plato de comida casera" loading="lazy" />
+        </figure>
+        <figure class="gallery__item gallery__item--tall reveal">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Plato principal servido" loading="lazy" />
+        </figure>
+        <figure class="gallery__item reveal">
+          <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80" alt="Copas de vino para acompañar" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="container">
+        <p class="gallery__note reveal">
+          ¿Más fotos y novedades del día? Seguinos en
+          <a href="https://www.instagram.com/afichezarate/" target="_blank" rel="noopener">@afichezarate</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS ============ -->
+    <section class="section section--alt" id="horarios">
+      <div class="container horarios__grid">
+        <div class="horarios__info">
+          <p class="eyebrow reveal">04 — Horarios &amp; ubicación</p>
+          <h2 class="section__title reveal">Te esperamos<br /><em>todos los días</em></h2>
+
+          <div class="horarios__card reveal">
+            <div class="horarios__row">
+              <span class="horarios__day">Lunes a sábado</span>
+              <span class="horarios__time">12:00 – 15:00 hs</span>
+            </div>
+            <div class="horarios__row">
+              <span class="horarios__day">Lunes a sábado</span>
+              <span class="horarios__time">19:00 – 23:00 hs</span>
+            </div>
+            <div class="horarios__row horarios__row--closed">
+              <span class="horarios__day">Domingos</span>
+              <span class="horarios__time">Cerrado</span>
+            </div>
+          </div>
+
+          <p class="reveal">
+            <strong>Dirección:</strong> Independencia 963, B2800 Zárate, Provincia de
+            Buenos Aires.
+            <a href="https://www.google.com/maps/search/?api=1&query=Afiche+Zarate+Independencia+963" target="_blank" rel="noopener">Cómo llegar →</a>
+          </p>
+          <p class="reveal">
+            Aceptamos <strong>tarjetas de crédito y débito</strong>. Delivery, take away
+            y reservas por teléfono al
+            <a href="tel:+543487448944"><strong>03487-448944</strong></a>.
+          </p>
+        </div>
+
+        <div class="horarios__map reveal">
+          <iframe
+            title="Mapa de ubicación de Afiche en Independencia 963, Zárate"
+            src="https://www.google.com/maps?q=Afiche+Zarate,+Independencia+963,+Z%C3%A1rate,+Buenos+Aires&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section contacto" id="contacto">
+      <div class="container contacto__inner">
+        <p class="eyebrow reveal">05 — Reservas &amp; contacto</p>
+        <h2 class="section__title reveal">Pedí, reservá o<br /><em>pasate a comer</em></h2>
+        <p class="section__lead reveal">
+          Reservas y delivery por teléfono. También podés escribirnos por WhatsApp o
+          seguir el día a día de la casa en nuestras redes.
+        </p>
+
+        <a class="contacto__phone reveal" href="tel:+543487448944">
+          <span class="contacto__phone-label">Llamanos al</span>
+          <span class="contacto__phone-number">03487-448944</span>
+        </a>
+
+        <div class="contacto__buttons reveal">
+          <a class="btn btn--primary" href="tel:+543487448944">Llamar ahora</a>
+          <a class="btn btn--wa" href="https://wa.me/543487448944?text=Hola%20Afiche%2C%20quiero%20hacer%20una%20reserva" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--ghost" href="https://www.instagram.com/afichezarate/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn--ghost" href="https://www.facebook.com/afichezte/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+
+        <p class="contacto__meta reveal">
+          Independencia 963, Zárate · Lun a Sáb 12–15 y 19–23 hs · Delivery · Take away · Tarjetas
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="footer__logo">Afiche<span>.</span></span>
+        <p>Bodegón &amp; cocina casera en el corazón de Zárate. ★ 4,6 en Google.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <a href="tel:+543487448944">03487-448944</a>
+        <a href="https://wa.me/543487448944" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/afichezarate/" target="_blank" rel="noopener">@afichezarate</a>
+        <a href="https://www.facebook.com/afichezte/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="footer__col">
+        <h4>Ubicación</h4>
+        <p>Independencia 963<br />B2800 Zárate<br />Pcia. de Buenos Aires</p>
+      </div>
+      <div class="footer__col">
+        <h4>Horarios</h4>
+        <p>Lun a Sáb<br />12:00 – 15:00 hs<br />19:00 – 23:00 hs<br /><span class="footer__closed">Domingos: cerrado</span></p>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© <span id="year"></span> Afiche — Zárate. Todos los derechos reservados.</span>
+      
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
